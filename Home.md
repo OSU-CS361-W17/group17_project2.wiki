@@ -1,14 +1,13 @@
 ## Target Platform
-_Select a Target Platform. As a group, decide on a target platform (i.e. type of device) and layout for your updated Battleship game. Designing for a vertical iPad layout is much different than a 16:9 laptop screen. Input method will also inform design decisions (e.g. touchscreen, mouse, joystick). Add a description of both the target platform and the layout on the wiki pages of your group's Project Stage 2 repository._
+Select a Target Platform. As a group, decide on a target platform (i.e. type of device) and layout for your updated Battleship game. Designing for a vertical iPad layout is much different than a 16:9 laptop screen. Input method will also inform design decisions (e.g. touchscreen, mouse, joystick). Add a description of both the target platform and the layout on the wiki pages of your group's Project Stage 2 repository._
 
 
-We will be developing for a normal 15inch laptop screen with a mouse/trackpad input. Our layout will consist of a split screen with the user board and controls on the left side and the AI board and fire button on the right side. This will enhance usability by removing the need to scroll and having all visuals and controls on the same page. 
+**We will be developing for a normal 15inch laptop screen with a mouse/trackpad input. Our layout will consist of a split screen with the user board and controls on the left side and the AI board and fire button on the right side. This will enhance usability by removing the need to scroll and having all visuals and controls on the same page. **
 
 
-***
 
 ## Target User
 _Select a Target User. As a group, decide on a specific user population that could reasonably be assumed to want to play the Battleship game on your selected platform and layout. Add a description of this target user on the wiki pages of your group's Project Stage 2 repository. Note that your description should include user characteristics that can help you make design and usability decisions about your updated Battleship game._
 
 
-Our target user/population is an average college student with proficient computer literacy. Our subject is used to using the internet and software for personal use and for school. Our subject will play our battleship in between classes or at home when he or she needs a break from work.
+**Our target user/population is an average college student with proficient computer literacy. Our subject is used to using the internet and software for personal use and for school. Our subject will play our battleship in between classes or at home when he or she needs a break from work.**
