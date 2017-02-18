@@ -9,7 +9,7 @@ _Select a Target User. As a group, decide on a specific user population that cou
 
 
 **Our target demographic is the average college student. Our subject will play our battleship in between classes or at home when he or she needs a break from work.
-What we expect from the average user of this demographic: Proficient in basic computer literacy - using the internet and basic software for school/personal enjoyment. The average college student should have attained these skills prior to attending college, and will be able to catch on quickly to the game without very much direction.**
+What we expect from the average user of this demographic: Proficiency in basic computer literacy - using the internet and basic software for school/personal enjoyment. The average college student should have attained these skills prior to attending college, and will be able to catch on quickly to the game without very much direction.**
 
 **The photo's below are the blank, error, and mid-game state of our final prototype, which is comprised of the three best designs which were turned in by paper copy on 02/16/17 along with our 9 individual paper prototypes.**
 ![](http://oi66.tinypic.com/rvhlzd.jpg)
