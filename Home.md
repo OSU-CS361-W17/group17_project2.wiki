@@ -9,4 +9,5 @@ Select a Target Platform. As a group, decide on a target platform (i.e. type of 
 _Select a Target User. As a group, decide on a specific user population that could reasonably be assumed to want to play the Battleship game on your selected platform and layout. Add a description of this target user on the wiki pages of your group's Project Stage 2 repository. Note that your description should include user characteristics that can help you make design and usability decisions about your updated Battleship game._
 
 
-**Our target user/population is an average college student with proficient computer literacy. Our subject is used to using the internet and software for personal use and for school. Our subject will play our battleship in between classes or at home when he or she needs a break from work.**
+**Our target demographic is the average college student. Our subject will play our battleship in between classes or at home when he or she needs a break from work.
+What we expect from the average user of this demographic - Proficient in basic computer literacy: used to using the internet and basic software for school/personal enjoyment. The average college student should have attained these skills prior to attending college, and will be able to catch on quickly to the game without very much direction.**
